@@ -6,12 +6,6 @@ public class MazeMovement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public float speed = 10.0f;
     public float rotationSpeed = 10.0f;
-
-    bool downPressed = false;
-    bool leftPressed = false;
-    bool rightPressed = false;
-    bool upPressed = false;
-
     void Start()
     {
 
@@ -24,6 +18,8 @@ public class MazeMovement : MonoBehaviour
         float rotation = Input.GetAxis("Horizontal") * rotationSpeed;
 
         transform.Rotate(0, 0, translation);
+        transform.Rotate(rotation, 0, 0);
+        
  
     }
 }
