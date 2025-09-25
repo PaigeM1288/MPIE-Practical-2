@@ -4,8 +4,8 @@ using UnityEngine;
 public class MazeMovement : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public float speed = 10.0f;
-    public float rotationSpeed = 10.0f;
+    public float speed = 5.0f;
+    public float rotationSpeed = 5.0f;
     void Start()
     {
 
@@ -19,7 +19,6 @@ public class MazeMovement : MonoBehaviour
 
         transform.Rotate(0, 0, translation);
         transform.Rotate(rotation, 0, 0);
-        
  
     }
 }
