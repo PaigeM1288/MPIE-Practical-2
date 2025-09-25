@@ -17,8 +17,10 @@ public class MazeMovement : MonoBehaviour
         float translation = Input.GetAxis("Vertical") * speed;
         float rotation = Input.GetAxis("Horizontal") * rotationSpeed;
 
+        // first on Z axis, second on X axis
         transform.Rotate(0, 0, translation);
         transform.Rotate(rotation, 0, 0);
  
+    
     }
 }
